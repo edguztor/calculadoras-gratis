@@ -14,6 +14,8 @@ const TOOLS = [
   { href: "/porcentaje", emoji: "💯", label: "Calculadora de Porcentaje",  desc: "Porcentajes, aumentos y descuentos",      color: "purple", bg: "bg-purple-50", border: "border-purple-200" },
   { href: "/iva",        emoji: "🧾", label: "Calculadora de IVA",         desc: "Agrega o quita el IVA al instante",       color: "red",    bg: "bg-red-50",    border: "border-red-200" },
   { href: "/converter",  emoji: "🔄", label: "Convertidor de Unidades",    desc: "Longitud, peso, temperatura y área",     color: "cyan",   bg: "bg-cyan-50",   border: "border-cyan-200" },
+  { href: "/nomina",     emoji: "💼", label: "Nómina / ISR 2026",          desc: "Sueldo neto con tablas SAT oficiales",    color: "emerald",bg: "bg-emerald-50",border: "border-emerald-200" },
+  { href: "/finiquito",  emoji: "📋", label: "Finiquito LFT 2026",         desc: "Renuncia o despido injustificado",        color: "rose",   bg: "bg-rose-50",   border: "border-rose-200" },
 ];
 
 export default function Home() {

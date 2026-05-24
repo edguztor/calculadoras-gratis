@@ -40,6 +40,8 @@ const TOOLS = [
   { href: "/porcentaje", label: "Porcentaje" },
   { href: "/iva",        label: "IVA" },
   { href: "/converter",  label: "Convertidor" },
+  { href: "/nomina",     label: "Nómina ISR" },
+  { href: "/finiquito",  label: "Finiquito" },
 ];
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
